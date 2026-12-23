@@ -353,3 +353,12 @@ def test_a_year_ending_early_in_january_counts_as_the_year_before():
     assert fiscal_year("2011-01-02") == 2010
     assert fiscal_year("2011-12-31") == 2011
     assert fiscal_year("2026-01-25") == 2026
+
+
+def test_a_year_with_zero_revenue_has_no_margin_but_other_years_keep_theirs():
+    data = company()
+    data["facts"]["us-gaap"]["Revenues"]["units"]["USD"][0]["val"] = 0
+    facts = build(data, "TEST", "2026-12-18", 50.0).facts
+    assert 2024 not in facts["C2"].values and 2024 not in facts["N1"].values
+    assert 2025 not in facts["C4"].values
+    assert facts["C2"].values[2026] == pytest.approx(12)
