@@ -111,6 +111,7 @@ export SEC_EDGAR_USER_AGENT="your-name your-contact-address"
 
 ## 致謝與授權
 
+- 本 repo 的程式碼採用 [MIT 授權](LICENSE)。
 - [TradingAgents](https://github.com/TauricResearch/TradingAgents)（Tauric Research，Apache-2.0）以獨立依賴的方式使用，採用其 `0.7.x` 分支。
 - 題材與成長觀點的規則由本專案依公開訪談自行撰寫，未引用逐字稿，也不代表任何人發言。
 - 財報文字與數字來自 SEC EDGAR。
