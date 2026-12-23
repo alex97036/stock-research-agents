@@ -1,0 +1,417 @@
+{
+  "ticker": "TSM",
+  "as_of": "2026-12-18",
+  "filing": "0001628280-26-025362",
+  "labelling": "Questions and evidence were written by reading the filing, before any search was run on it.",
+  "questions": [
+    {
+      "id": "d01",
+      "expert": "gooaye",
+      "style": "direct",
+      "question": "What share of net revenue came from the ten largest customers in 2025?",
+      "evidence": [
+        "70%, 76% and 78% of our net revenue"
+      ],
+      "set": "direct"
+    },
+    {
+      "id": "d02",
+      "expert": "gooaye",
+      "style": "direct",
+      "question": "What are the expected capital expenditures in 2026?",
+      "evidence": [
+        "Our capital expenditures in 2026 are expected to be between US$52 billion",
+        "Our capital expenditures for 2026 are expected to be between US$52 billion"
+      ],
+      "set": "direct"
+    },
+    {
+      "id": "d03",
+      "expert": "gooaye",
+      "style": "direct",
+      "question": "When did 2-nanometer technology enter volume production?",
+      "evidence": [
+        "Our 2-nanometer technology entered volume production in 2025"
+      ],
+      "set": "direct"
+    },
+    {
+      "id": "d04",
+      "expert": "buffett",
+      "style": "direct",
+      "question": "Why did gross margin increase in 2025?",
+      "evidence": [
+        "our gross margin increased to 59.9%"
+      ],
+      "set": "direct"
+    },
+    {
+      "id": "d05",
+      "expert": "buffett",
+      "style": "direct",
+      "question": "How much did the company spend on research and development in 2025?",
+      "evidence": [
+        "NT$246,427 million"
+      ],
+      "set": "direct"
+    },
+    {
+      "id": "d06",
+      "expert": "skeptic",
+      "style": "direct",
+      "question": "How much were the losses from earthquakes?",
+      "evidence": [
+        "in losses from earthquakes, net of insurance claim"
+      ],
+      "set": "direct"
+    },
+    {
+      "id": "d07",
+      "expert": "buffett",
+      "style": "direct",
+      "question": "How many employees does the company have?",
+      "evidence": [
+        "our total employee population was 90,557"
+      ],
+      "set": "direct"
+    },
+    {
+      "id": "d08",
+      "expert": "buffett",
+      "style": "direct",
+      "question": "What U.S. CHIPS Act funding did TSMC Arizona agree to receive?",
+      "evidence": [
+        "up to US$6.6 billion in total direct funding"
+      ],
+      "set": "direct"
+    },
+    {
+      "id": "d09",
+      "expert": "skeptic",
+      "style": "direct",
+      "question": "What patent litigation is the company a party to?",
+      "evidence": [
+        "Marlin Semiconductor Limited"
+      ],
+      "set": "direct"
+    },
+    {
+      "id": "d10",
+      "expert": "buffett",
+      "style": "direct",
+      "question": "What payment term is granted to customers?",
+      "evidence": [
+        "the payment term granted to customers is due 30 days"
+      ],
+      "set": "direct"
+    },
+    {
+      "id": "d11",
+      "expert": "skeptic",
+      "style": "direct",
+      "question": "What is the status of the export license for the Nanjing fab?",
+      "evidence": [
+        "an annual export license"
+      ],
+      "set": "direct"
+    },
+    {
+      "id": "d12",
+      "expert": "buffett",
+      "style": "direct",
+      "question": "Does the company use derivative instruments to hedge exchange rate risk?",
+      "evidence": [
+        "we used derivative financial instruments to partially hedge the currency exchange rate risk"
+      ],
+      "set": "direct"
+    },
+    {
+      "id": "p01",
+      "expert": "buffett",
+      "style": "paraphrase",
+      "question": "How badly would a weaker dollar hurt profitability?",
+      "evidence": [
+        "every 1% depreciation of the U.S. dollar"
+      ],
+      "set": "reworded"
+    },
+    {
+      "id": "p02",
+      "expert": "skeptic",
+      "style": "paraphrase",
+      "question": "Did any of its chips end up with a blacklisted buyer?",
+      "evidence": [
+        "might have been diverted to a restricted entity"
+      ],
+      "set": "reworded"
+    },
+    {
+      "id": "p03",
+      "expert": "skeptic",
+      "style": "paraphrase",
+      "question": "Might the Taiwanese government sell its stake?",
+      "evidence": [
+        "which owned 6.38% of TSMC"
+      ],
+      "set": "reworded"
+    },
+    {
+      "id": "p04",
+      "expert": "skeptic",
+      "style": "paraphrase",
+      "question": "Could blackouts or drought stop production?",
+      "evidence": [
+        "We have occasionally experienced power outages"
+      ],
+      "set": "reworded"
+    },
+    {
+      "id": "p05",
+      "expert": "gooaye",
+      "style": "paraphrase",
+      "question": "Are clients paying up front to lock in production slots?",
+      "evidence": [
+        "to pay temporary receipts in order to retain specified capacity"
+      ],
+      "set": "reworded"
+    },
+    {
+      "id": "p06",
+      "expert": "buffett",
+      "style": "paraphrase",
+      "question": "What happens to profits when factories sit partly idle?",
+      "evidence": [
+        "a significant portion of our operating costs is fixed"
+      ],
+      "set": "reworded"
+    },
+    {
+      "id": "p07",
+      "expert": "gooaye",
+      "style": "paraphrase",
+      "question": "Which line of business contributed most to last year's growth?",
+      "evidence": [
+        "mainly came from High Performance Computing of NT$716,040 million"
+      ],
+      "set": "reworded"
+    },
+    {
+      "id": "p08",
+      "expert": "skeptic",
+      "style": "paraphrase",
+      "question": "Could foreign governments take back the subsidies they promised?",
+      "evidence": [
+        "obligate us to repay all or a portion of amounts already received",
+        "potential clawbacks of government grants"
+      ],
+      "set": "reworded"
+    },
+    {
+      "id": "p09",
+      "expert": "skeptic",
+      "style": "paraphrase",
+      "question": "Is building plants overseas more expensive than at home?",
+      "evidence": [
+        "higher costs associated with the construction of new fabs"
+      ],
+      "set": "reworded"
+    },
+    {
+      "id": "p10",
+      "expert": "skeptic",
+      "style": "paraphrase",
+      "question": "Do American import taxes affect the company?",
+      "evidence": [
+        "announced a 10% baseline tariff",
+        "imposing a 25% ad valorem tariff",
+        "reduce U.S. reciprocal tariff rates on Taiwanese goods",
+        "Any tariffs imposed on imports of semiconductor manufacturing materials"
+      ],
+      "set": "reworded"
+    },
+    {
+      "id": "p11",
+      "expert": "skeptic",
+      "style": "paraphrase",
+      "question": "Have hackers or viruses ever hit the company?",
+      "evidence": [
+        "we experienced and may in the future be subject to attack by malicious software"
+      ],
+      "set": "reworded"
+    },
+    {
+      "id": "p12",
+      "expert": "skeptic",
+      "style": "paraphrase",
+      "question": "Does it depend on a handful of toolmakers?",
+      "evidence": [
+        "available from a limited number of suppliers"
+      ],
+      "set": "reworded"
+    },
+    {
+      "id": "p13",
+      "expert": "skeptic",
+      "style": "paraphrase",
+      "question": "Are any inputs bought from just one vendor?",
+      "evidence": [
+        "raw materials from sole-sourced suppliers"
+      ],
+      "set": "reworded"
+    },
+    {
+      "id": "p14",
+      "expert": "gooaye",
+      "style": "paraphrase",
+      "question": "Are big tech firms now creating their own chips?",
+      "evidence": [
+        "a growing trend among system companies designing their own semiconductors"
+      ],
+      "set": "reworded"
+    },
+    {
+      "id": "p15",
+      "expert": "buffett",
+      "style": "paraphrase",
+      "question": "Do workers get a cut of the earnings?",
+      "evidence": [
+        "our employees participate in our profits sharing program"
+      ],
+      "set": "reworded"
+    },
+    {
+      "id": "p16",
+      "expert": "buffett",
+      "style": "paraphrase",
+      "question": "How often are shareholders paid?",
+      "evidence": [
+        "authorized to approve quarterly cash dividends"
+      ],
+      "set": "reworded"
+    },
+    {
+      "id": "p17",
+      "expert": "buffett",
+      "style": "paraphrase",
+      "question": "How much does it owe lenders?",
+      "evidence": [
+        "our aggregate long-term debts were NT$1,032,988 million"
+      ],
+      "set": "reworded"
+    },
+    {
+      "id": "p18",
+      "expert": "gooaye",
+      "style": "paraphrase",
+      "question": "Which part of the world drove the jump in orders?",
+      "evidence": [
+        "increase in orders from North America of NT$843,944 million"
+      ],
+      "set": "reworded"
+    },
+    {
+      "id": "p19",
+      "expert": "buffett",
+      "style": "paraphrase",
+      "question": "Does the firm own the ground its plants stand on?",
+      "evidence": [
+        "of land is leased by us from the Hsinchu Science Park Administration",
+        "We have leased from the Central Taiwan Science Park Administration",
+        "TSMC Nanjing owns the land use rights"
+      ],
+      "set": "reworded"
+    },
+    {
+      "id": "p20",
+      "expert": "gooaye",
+      "style": "paraphrase",
+      "question": "Can clients split the cost of trial runs?",
+      "evidence": [
+        "to customers on a shared-cost basis",
+        "By sharing mask costs among our customers"
+      ],
+      "set": "reworded"
+    },
+    {
+      "id": "p21",
+      "expert": "buffett",
+      "style": "paraphrase",
+      "question": "Do people holding the New York-listed shares get a say at meetings?",
+      "evidence": [
+        "ADS holders will not generally be able to exercise the voting rights"
+      ],
+      "set": "reworded"
+    },
+    {
+      "id": "p22",
+      "expert": "skeptic",
+      "style": "paraphrase",
+      "question": "Are monopoly watchdogs a threat?",
+      "evidence": [
+        "we are subject to heightened risks of antitrust investigations",
+        "We are also subject to antitrust compliance requirements"
+      ],
+      "set": "reworded"
+    },
+    {
+      "id": "p23",
+      "expert": "buffett",
+      "style": "paraphrase",
+      "question": "Which tax breaks does it enjoy at home?",
+      "evidence": [
+        "investment tax credit of 25% on qualified R&D expenditure"
+      ],
+      "set": "reworded"
+    },
+    {
+      "id": "p24",
+      "expert": "gooaye",
+      "style": "paraphrase",
+      "question": "Does launching a brand-new process hurt profitability at first?",
+      "evidence": [
+        "our gross margin would be negatively impacted in the year when a new technology is introduced"
+      ],
+      "set": "reworded"
+    },
+    {
+      "id": "p25",
+      "expert": "skeptic",
+      "style": "paraphrase",
+      "question": "Could rivals backed by public money gain an edge?",
+      "evidence": [
+        "receiving direct or indirect government subsidies"
+      ],
+      "set": "reworded"
+    },
+    {
+      "id": "p26",
+      "expert": "skeptic",
+      "style": "paraphrase",
+      "question": "Might tension across the Taiwan Strait hurt the share price?",
+      "evidence": [
+        "certain past developments in relations between the R.O.C. and the P.R.C."
+      ],
+      "set": "reworded"
+    },
+    {
+      "id": "p27",
+      "expert": "buffett",
+      "style": "paraphrase",
+      "question": "Can staff be moved between sites to fix production problems?",
+      "evidence": [
+        "temporarily reassign thousands of our engineers"
+      ],
+      "set": "reworded"
+    },
+    {
+      "id": "p28",
+      "expert": "buffett",
+      "style": "paraphrase",
+      "question": "How many plants does it run and where?",
+      "evidence": [
+        "nine 300mm wafer fabs, and seven advanced backend fabs"
+      ],
+      "set": "reworded"
+    }
+  ]
+}

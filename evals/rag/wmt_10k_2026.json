@@ -1,0 +1,413 @@
+{
+ "ticker": "WMT",
+ "as_of": "2026-12-18",
+ "questions": [
+  {
+   "id": "w01",
+   "expert": "buffett",
+   "question": "What percentage of net sales came from the largest segment?",
+   "answer_in": "text",
+   "evidence": [
+    "representing 68% of our fiscal 2026 consolidated net sales"
+   ]
+  },
+  {
+   "id": "w02",
+   "expert": "buffett",
+   "question": "Why did gross profit as a percentage of net sales change?",
+   "answer_in": "text",
+   "evidence": [
+    "The increase in fiscal 2026 was primarily driven by the Walmart U.S. segment, due to disciplined inventory management"
+   ]
+  },
+  {
+   "id": "w03",
+   "expert": "buffett",
+   "question": "Why did operating expenses as a percentage of net sales change?",
+   "answer_in": "text",
+   "evidence": [
+    "influenced by rising costs to resolve claims across retail and related industries"
+   ]
+  },
+  {
+   "id": "w04",
+   "expert": "buffett",
+   "question": "How much remains authorized under the share repurchase program?",
+   "answer_in": "text",
+   "evidence": [
+    "approved a new $30.0 billion share repurchase authorization"
+   ]
+  },
+  {
+   "id": "w05",
+   "expert": "buffett",
+   "question": "What capital expenditures are expected in the next fiscal year?",
+   "answer_in": "text",
+   "evidence": [
+    "approximately $25 billion to $27 billion"
+   ]
+  },
+  {
+   "id": "w06",
+   "expert": "buffett",
+   "question": "What annual dividend per share was approved for the next fiscal year?",
+   "answer_in": "text",
+   "evidence": [
+    "fiscal 2027 annual dividend of $0.99 per share"
+   ]
+  },
+  {
+   "id": "w07",
+   "expert": "buffett",
+   "question": "What was the return on investment, and why did it change?",
+   "answer_in": "text",
+   "evidence": [
+    "ROI was 15.1% and 15.5%"
+   ]
+  },
+  {
+   "id": "w08",
+   "expert": "buffett",
+   "question": "Does the company own or lease most of its stores?",
+   "answer_in": "table",
+   "evidence": []
+  },
+  {
+   "id": "w09",
+   "expert": "buffett",
+   "question": "Which critical audit matter did the auditor identify?",
+   "answer_in": "table",
+   "evidence": []
+  },
+  {
+   "id": "w10",
+   "expert": "buffett",
+   "question": "Was any goodwill impairment recorded during the year?",
+   "answer_in": "text",
+   "evidence": [
+    "the Company has not recorded any impairment charges related to goodwill"
+   ]
+  },
+  {
+   "id": "w11",
+   "expert": "buffett",
+   "question": "How large are the undrawn committed lines of credit?",
+   "answer_in": "text",
+   "evidence": [
+    "$15.0 billion of various undrawn committed lines of credit"
+   ]
+  },
+  {
+   "id": "w12",
+   "expert": "buffett",
+   "question": "How many associates does the company employ worldwide?",
+   "answer_in": "text",
+   "evidence": [
+    "approximately 2.1 million associates"
+   ]
+  },
+  {
+   "id": "w13",
+   "expert": "buffett",
+   "question": "Who are the main competitors?",
+   "answer_in": "text",
+   "evidence": [
+    "We compete with brick and mortar, eCommerce and omnichannel retailers operating",
+    "many other local, regional, national and global physical, eCommerce and omnichannel retailers"
+   ]
+  },
+  {
+   "id": "w14",
+   "expert": "buffett",
+   "question": "Why did the effective income tax rate change?",
+   "answer_in": "text",
+   "evidence": [
+    "which provided no tax benefit"
+   ]
+  },
+  {
+   "id": "w15",
+   "expert": "buffett",
+   "question": "How much free cash flow was generated?",
+   "answer_in": "table",
+   "evidence": []
+  },
+  {
+   "id": "w16",
+   "expert": "buffett",
+   "question": "Did management conclude that internal control over financial reporting was effective?",
+   "answer_in": "text",
+   "evidence": [
+    "Walmart's internal control over financial reporting was effective as of January 31, 2026"
+   ]
+  },
+  {
+   "id": "w17",
+   "expert": "buffett",
+   "question": "Is executive pay tied to performance targets?",
+   "answer_in": "borderline",
+   "evidence": []
+  },
+  {
+   "id": "w18",
+   "expert": "buffett",
+   "question": "How much was spent on research and development?",
+   "answer_in": "nowhere",
+   "evidence": []
+  },
+  {
+   "id": "w19",
+   "expert": "buffett",
+   "question": "What credit ratings have the rating agencies assigned to the company's debt?",
+   "answer_in": "table",
+   "evidence": []
+  },
+  {
+   "id": "w20",
+   "expert": "gooaye",
+   "question": "How much did eCommerce contribute to comparable sales growth?",
+   "answer_in": "text",
+   "evidence": [
+    "eCommerce sales positively contributed approximately"
+   ]
+  },
+  {
+   "id": "w21",
+   "expert": "gooaye",
+   "question": "What drove the increase in net sales?",
+   "answer_in": "text",
+   "evidence": [
+    "In fiscal 2026, growth was primarily driven by increases in average ticket and transactions"
+   ]
+  },
+  {
+   "id": "w22",
+   "expert": "gooaye",
+   "question": "What is the dollar amount of order backlog?",
+   "answer_in": "nowhere",
+   "evidence": []
+  },
+  {
+   "id": "w23",
+   "expert": "gooaye",
+   "question": "In which quarter is sales volume seasonally highest?",
+   "answer_in": "text",
+   "evidence": [
+    "our highest sales volume for each segment has occurred in the fourth quarter"
+   ]
+  },
+  {
+   "id": "w24",
+   "expert": "gooaye",
+   "question": "How much did advertising revenue grow?",
+   "answer_in": "nowhere",
+   "evidence": []
+  },
+  {
+   "id": "w25",
+   "expert": "gooaye",
+   "question": "How is the company using artificial intelligence?",
+   "answer_in": "text",
+   "evidence": [
+    "Our strategies increasingly include the use of AI-powered tools",
+    "identifying areas where AI can automate repetitive tasks",
+    "which increasingly incorporate the use of AI-powered tools",
+    "We continue to invest in AI to enhance our customers' shopping experience"
+   ]
+  },
+  {
+   "id": "w26",
+   "expert": "gooaye",
+   "question": "What share of net sales comes from outside the United States?",
+   "answer_in": "text",
+   "evidence": [
+    "representing 19% of our fiscal 2026 consolidated net sales",
+    "generated approximately 19% of our consolidated net sales",
+    "generated approximately 82% of our consolidated net sales"
+   ]
+  },
+  {
+   "id": "w27",
+   "expert": "gooaye",
+   "question": "How many new stores does the company plan to open?",
+   "answer_in": "nowhere",
+   "evidence": []
+  },
+  {
+   "id": "w28",
+   "expert": "gooaye",
+   "question": "How much did membership fee revenue grow?",
+   "answer_in": "text",
+   "evidence": [
+    "Membership fee revenue was $4.4 billion, $3.8 billion and $3.1 billion"
+   ]
+  },
+  {
+   "id": "w29",
+   "expert": "gooaye",
+   "question": "What is the company's market share in grocery?",
+   "answer_in": "nowhere",
+   "evidence": []
+  },
+  {
+   "id": "w30",
+   "expert": "gooaye",
+   "question": "What is the membership renewal rate?",
+   "answer_in": "nowhere",
+   "evidence": []
+  },
+  {
+   "id": "w31",
+   "expert": "gooaye",
+   "question": "What is the capacity utilization rate of distribution centers?",
+   "answer_in": "nowhere",
+   "evidence": []
+  },
+  {
+   "id": "w32",
+   "expert": "skeptic",
+   "question": "What opioid-related litigation is the company facing?",
+   "answer_in": "text",
+   "evidence": [
+    "includes approximately 230 cases with claims against the Company",
+    "United States of America v. Walmart Inc., et al., USDC, Dist. of DE",
+    "consolidated numerous lawsuits filed against a wide array of defendants",
+    "Several opioid-related cases against the Company remain pending",
+    "distribution practices involving opioids"
+   ]
+  },
+  {
+   "id": "w33",
+   "expert": "skeptic",
+   "question": "Does the company depend on merchandise imported from China?",
+   "answer_in": "text",
+   "evidence": [
+    "most of our imports coming from China, Mexico, Vietnam, India and Canada"
+   ]
+  },
+  {
+   "id": "w34",
+   "expert": "skeptic",
+   "question": "Has the company experienced a material cybersecurity incident?",
+   "answer_in": "text",
+   "evidence": [
+    "we are not aware of any risks from cybersecurity threats",
+    "to date they have not had a material adverse effect on our operating results or business"
+   ]
+  },
+  {
+   "id": "w35",
+   "expert": "skeptic",
+   "question": "Could tariffs increase the cost of merchandise?",
+   "answer_in": "text",
+   "evidence": [
+    "including through increases in the costs at which we purchase merchandise",
+    "tariffs, trade barriers or other measures that create barriers to or increase the costs"
+   ]
+  },
+  {
+   "id": "w36",
+   "expert": "skeptic",
+   "question": "How did currency exchange rate fluctuations affect net sales?",
+   "answer_in": "text",
+   "evidence": [
+    "Net sales were negatively impacted by $2.8 billion and $3.2 billion of fluctuations in currency exchange rates",
+    "negative fluctuations in currency exchange rates of $2.8 billion"
+   ]
+  },
+  {
+   "id": "w37",
+   "expert": "skeptic",
+   "question": "Are any employees represented by labor unions?",
+   "answer_in": "nowhere",
+   "evidence": []
+  },
+  {
+   "id": "w38",
+   "expert": "skeptic",
+   "question": "Did higher wages increase operating expenses?",
+   "answer_in": "text",
+   "evidence": [
+    "including associate wage investments and higher variable pay",
+    "planned investments in associate wages"
+   ]
+  },
+  {
+   "id": "w39",
+   "expert": "skeptic",
+   "question": "Who is the controlling shareholder, and how much do they own?",
+   "answer_in": "nowhere",
+   "evidence": []
+  },
+  {
+   "id": "w40",
+   "expert": "skeptic",
+   "question": "Does the company offer supplier financing programs?",
+   "answer_in": "text",
+   "evidence": [
+    "The Company has supplier financing programs with financial institutions"
+   ]
+  },
+  {
+   "id": "w41",
+   "expert": "skeptic",
+   "question": "Does any single customer account for more than 10% of revenue?",
+   "answer_in": "text",
+   "evidence": [
+    "did not generate material revenues from any single customer"
+   ]
+  },
+  {
+   "id": "w42",
+   "expert": "skeptic",
+   "question": "What is the employee turnover rate?",
+   "answer_in": "nowhere",
+   "evidence": []
+  },
+  {
+   "id": "w43",
+   "expert": "skeptic",
+   "question": "How much did inventory theft or shrink cost the company?",
+   "answer_in": "nowhere",
+   "evidence": []
+  },
+  {
+   "id": "w44",
+   "expert": "skeptic",
+   "question": "Has the company restated previously issued financial statements?",
+   "answer_in": "nowhere",
+   "evidence": []
+  },
+  {
+   "id": "w45",
+   "expert": "skeptic",
+   "question": "Is the company under investigation for violations of anti-corruption law?",
+   "answer_in": "nowhere",
+   "evidence": []
+  },
+  {
+   "id": "w46",
+   "expert": "skeptic",
+   "question": "Does the company rely on a single supplier for a significant share of purchases?",
+   "answer_in": "borderline",
+   "evidence": []
+  },
+  {
+   "id": "w47",
+   "expert": "skeptic",
+   "question": "What lawsuits has the Federal Trade Commission brought against the company?",
+   "answer_in": "text",
+   "evidence": [
+    "Federal Trade Commission, et al. v. Walmart Inc.",
+    "have reached a settlement regarding investigations into payment and operational practices of its Spark Driver platform"
+   ]
+  },
+  {
+   "id": "w48",
+   "expert": "skeptic",
+   "question": "How many customer data records were exposed in data breaches?",
+   "answer_in": "nowhere",
+   "evidence": []
+  }
+ ]
+}

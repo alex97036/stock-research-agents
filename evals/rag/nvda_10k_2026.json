@@ -1,0 +1,491 @@
+{
+  "ticker": "NVDA",
+  "form": "10-K",
+  "accession": "0001045810-26-000021",
+  "as_of": "2026-12-18",
+  "labelled_by": "Claude, not yet reviewed by a person",
+  "questions": [
+    {
+      "id": "q01",
+      "expert": "gooaye",
+      "style": "paraphrase",
+      "question": "How dependent are sales on just a handful of buyers?",
+      "evidence": [
+        "sales to one direct customer represented 22%",
+        "generate a significant amount of our revenue from a limited number of indirect customers"
+      ],
+      "set": "base"
+    },
+    {
+      "id": "q02",
+      "expert": "gooaye",
+      "style": "direct",
+      "question": "How large are the company's supply and capacity commitments?",
+      "evidence": [
+        "these commitments were $95.2 billion"
+      ],
+      "set": "base"
+    },
+    {
+      "id": "q03",
+      "expert": "gooaye",
+      "style": "direct",
+      "question": "What caused the H20 excess inventory charge?",
+      "evidence": [
+        "we incurred a $4.5 billion charge in the first quarter of fiscal year 2026"
+      ],
+      "set": "base"
+    },
+    {
+      "id": "q04",
+      "expert": "gooaye",
+      "style": "paraphrase",
+      "question": "What happens if the company builds more product than buyers end up wanting?",
+      "evidence": [
+        "If we overestimate demand, or if customers cancel or defer orders"
+      ],
+      "set": "base"
+    },
+    {
+      "id": "q05",
+      "expert": "gooaye",
+      "style": "paraphrase",
+      "question": "Could a lack of electricity hold back growth?",
+      "evidence": [
+        "The availability of data centers, energy, and capital to support the buildout"
+      ],
+      "set": "base"
+    },
+    {
+      "id": "q06",
+      "expert": "buffett",
+      "style": "paraphrase",
+      "question": "Why did profitability as a share of sales fall this year?",
+      "evidence": [
+        "Gross margin decreased in fiscal year 2026 as our business model transitioned",
+        "Gross margins decreased to 71.1% in fiscal year 2026"
+      ],
+      "set": "base"
+    },
+    {
+      "id": "q07",
+      "expert": "buffett",
+      "style": "paraphrase",
+      "question": "Are big clients designing their own chips instead of buying?",
+      "evidence": [
+        "Some of our customers have in-house expertise and internal development capabilities",
+        "large cloud services companies with internal teams designing hardware",
+        "Our partners or customers may develop their own solutions"
+      ],
+      "set": "base"
+    },
+    {
+      "id": "q08",
+      "expert": "buffett",
+      "style": "paraphrase",
+      "question": "How many programmers rely on the company's software tools?",
+      "evidence": [
+        "There are over 7.5 million developers worldwide using CUDA"
+      ],
+      "set": "base"
+    },
+    {
+      "id": "q09",
+      "expert": "buffett",
+      "style": "direct",
+      "question": "How much stock did the company repurchase in fiscal year 2026?",
+      "evidence": [
+        "we repurchased 282 million",
+        "we repurchased 282 million and 310 million shares"
+      ],
+      "set": "base"
+    },
+    {
+      "id": "q10",
+      "expert": "gooaye",
+      "style": "paraphrase",
+      "question": "Who manufactures the wafers and memory the company uses?",
+      "evidence": [
+        "We utilize foundries, such as Taiwan Semiconductor Manufacturing Company Limited"
+      ],
+      "set": "base"
+    },
+    {
+      "id": "q11",
+      "expert": "gooaye",
+      "style": "paraphrase",
+      "question": "Is the company shut out of selling AI chips in China?",
+      "evidence": [
+        "we were effectively foreclosed from competing in China's data center",
+        "we are already effectively foreclosed from the China market"
+      ],
+      "set": "base"
+    },
+    {
+      "id": "q12",
+      "expert": "skeptic",
+      "style": "paraphrase",
+      "question": "Has the company put money into startups that are also its buyers?",
+      "evidence": [
+        "These investments include AI model makers that purchase our products directly or through CSPs"
+      ],
+      "set": "base"
+    },
+    {
+      "id": "q13",
+      "expert": "skeptic",
+      "style": "direct",
+      "question": "What facility lease guarantees has the company given to partners?",
+      "evidence": [
+        "we entered into agreements to guarantee partners’ facility lease obligations",
+        "We provided $3.5 billion in land, power, and shell guarantees"
+      ],
+      "set": "base"
+    },
+    {
+      "id": "q14",
+      "expert": "gooaye",
+      "style": "direct",
+      "question": "How long are manufacturing lead times?",
+      "evidence": [
+        "extended lead times of more than 12 months",
+        "extended beyond twelve months for some products"
+      ],
+      "set": "base"
+    },
+    {
+      "id": "q15",
+      "expert": "buffett",
+      "style": "direct",
+      "question": "What is the employee turnover rate?",
+      "evidence": [
+        "our turnover rate was"
+      ],
+      "set": "base"
+    },
+    {
+      "id": "q16",
+      "expert": "skeptic",
+      "style": "paraphrase",
+      "question": "Which accounting judgment did the auditor find hardest to check?",
+      "evidence": [
+        "the Company charges cost of sales for inventory provisions to write-down inventory for excess or obsolete inventory",
+        "The principal considerations for our determination that performing procedures relating to the valuation of inventories"
+      ],
+      "set": "base"
+    },
+    {
+      "id": "q17",
+      "expert": "buffett",
+      "style": "paraphrase",
+      "question": "Could free AI models made by others hurt the business?",
+      "evidence": [
+        "Open-source AI is dependent on developer adoption"
+      ],
+      "set": "base"
+    },
+    {
+      "id": "q18",
+      "expert": "buffett",
+      "style": "direct",
+      "question": "What did the company acquire in the Groq license agreement?",
+      "evidence": [
+        "we entered into a non‑exclusive license agreement with Groq"
+      ],
+      "set": "base"
+    },
+    {
+      "id": "q19",
+      "expert": "gooaye",
+      "style": "paraphrase",
+      "question": "Do buyers hold off purchases when a newer generation is about to launch?",
+      "evidence": [
+        "reduced demand for current generation architectures when customers anticipate transitions",
+        "Customers may postpone purchasing new architectures",
+        "Customers may delay purchasing existing products as we increase the frequency"
+      ],
+      "set": "base"
+    },
+    {
+      "id": "q20",
+      "expert": "buffett",
+      "style": "paraphrase",
+      "question": "How much is the company on the hook for renting cloud computing in coming years?",
+      "evidence": [
+        "Multi-year cloud service agreement commitments as of January 25, 2026, were $27 billion"
+      ],
+      "set": "base"
+    },
+    {
+      "id": "h01",
+      "expert": "buffett",
+      "style": "paraphrase",
+      "question": "Could an outside bidder take control of the company against the board's wishes?",
+      "evidence": [
+        "The anti-takeover provisions of the Delaware General Corporation Law",
+        "our agreement with Microsoft could delay or prevent a change in control"
+      ],
+      "set": "hard"
+    },
+    {
+      "id": "h02",
+      "expert": "skeptic",
+      "style": "paraphrase",
+      "question": "Are antitrust authorities looking into how the company does business?",
+      "evidence": [
+        "the French Competition Authority collected information from us",
+        "China’s antitrust regulators published their preliminary finding"
+      ],
+      "set": "hard"
+    },
+    {
+      "id": "h03",
+      "expert": "skeptic",
+      "style": "paraphrase",
+      "question": "How might fighting in the Middle East affect its staff?",
+      "evidence": [
+        "approximately 6,000 employees in the region"
+      ],
+      "set": "hard"
+    },
+    {
+      "id": "h04",
+      "expert": "skeptic",
+      "style": "paraphrase",
+      "question": "Do clients get extra time to settle their bills?",
+      "evidence": [
+        "granted and may continue to grant extended payment terms",
+        "our extended payment term arrangements with certain customers"
+      ],
+      "set": "hard"
+    },
+    {
+      "id": "h05",
+      "expert": "gooaye",
+      "style": "paraphrase",
+      "question": "Can buyers walk away from an order without paying anything?",
+      "evidence": [
+        "generally cancel, change, or delay product purchase commitments with little notice"
+      ],
+      "set": "hard"
+    },
+    {
+      "id": "h06",
+      "expert": "skeptic",
+      "style": "paraphrase",
+      "question": "Is the company lending money so that clients can afford its equipment?",
+      "evidence": [
+        "have been asked to offer financing arrangements"
+      ],
+      "set": "hard"
+    },
+    {
+      "id": "h07",
+      "expert": "skeptic",
+      "style": "paraphrase",
+      "question": "Would a quake near headquarters be a problem?",
+      "evidence": [
+        "our operations vulnerable to natural disasters such as earthquakes"
+      ],
+      "set": "hard"
+    },
+    {
+      "id": "h08",
+      "expert": "gooaye",
+      "style": "paraphrase",
+      "question": "Did people minting digital coins distort past sales?",
+      "evidence": [
+        "began to be used for mining digital currencies"
+      ],
+      "set": "hard"
+    },
+    {
+      "id": "h09",
+      "expert": "skeptic",
+      "style": "paraphrase",
+      "question": "Are investors suing over things executives said?",
+      "evidence": [
+        "we are defending a securities class action lawsuit",
+        "The plaintiffs in the putative securities class action lawsuit",
+        "The putative derivative lawsuit"
+      ],
+      "set": "hard"
+    },
+    {
+      "id": "h10",
+      "expert": "buffett",
+      "style": "paraphrase",
+      "question": "How many shares were held back to pay workers' taxes?",
+      "evidence": [
+        "we withheld approximately 51 million shares"
+      ],
+      "set": "hard"
+    },
+    {
+      "id": "h11",
+      "expert": "skeptic",
+      "style": "paraphrase",
+      "question": "Could swapping out the bookkeeping software cause trouble?",
+      "evidence": [
+        "new enterprise resource planning, or ERP"
+      ],
+      "set": "hard"
+    },
+    {
+      "id": "h12",
+      "expert": "skeptic",
+      "style": "paraphrase",
+      "question": "Has staff carelessness ever exposed internal information?",
+      "evidence": [
+        "employees posting company data on third-party websites without permission"
+      ],
+      "set": "hard"
+    },
+    {
+      "id": "h13",
+      "expert": "gooaye",
+      "style": "paraphrase",
+      "question": "How often does a new generation of data center chips come out?",
+      "evidence": [
+        "on a one-year product cadence",
+        "complete new computing solutions each year"
+      ],
+      "set": "hard"
+    },
+    {
+      "id": "h14",
+      "expert": "buffett",
+      "style": "paraphrase",
+      "question": "Which rivals sell competing graphics and AI processors?",
+      "evidence": [
+        "such as Advanced Micro Devices, Inc., or AMD, Huawei Technologies"
+      ],
+      "set": "hard"
+    },
+    {
+      "id": "h15",
+      "expert": "buffett",
+      "style": "paraphrase",
+      "question": "Does the company run its own factories?",
+      "evidence": [
+        "We utilize a fabless and contracting manufacturing strategy",
+        "We do not assemble, test, or package our products",
+        "Our semiconductor wafers are manufactured, assembled, tested and packaged by third parties"
+      ],
+      "set": "hard"
+    },
+    {
+      "id": "h16",
+      "expert": "skeptic",
+      "style": "paraphrase",
+      "question": "What could push up the share of profit paid to governments?",
+      "evidence": [
+        "If U.S. tax rates increase or the FDDEI deduction is reduced",
+        "Our future effective tax rate may also be affected"
+      ],
+      "set": "hard"
+    },
+    {
+      "id": "h17",
+      "expert": "buffett",
+      "style": "paraphrase",
+      "question": "How much could it borrow short term if it needed cash?",
+      "evidence": [
+        "increased the amount of our commercial paper program"
+      ],
+      "set": "hard"
+    },
+    {
+      "id": "h18",
+      "expert": "gooaye",
+      "style": "paraphrase",
+      "question": "Did connecting equipment grow faster than processors?",
+      "evidence": [
+        "Revenue from Data Center networking grew 142%"
+      ],
+      "set": "hard"
+    },
+    {
+      "id": "h19",
+      "expert": "skeptic",
+      "style": "paraphrase",
+      "question": "Is the deal with the maker of ChatGPT certain?",
+      "evidence": [
+        "We are finalizing an investment and partnership agreement with OpenAI"
+      ],
+      "set": "hard"
+    },
+    {
+      "id": "h20",
+      "expert": "buffett",
+      "style": "paraphrase",
+      "question": "What might stricter visa rules do to hiring?",
+      "evidence": [
+        "Changes in immigration and work permit regulations"
+      ],
+      "set": "hard"
+    },
+    {
+      "id": "h21",
+      "expert": "gooaye",
+      "style": "paraphrase",
+      "question": "What conditions apply to shipping H200 chips to Chinese buyers?",
+      "evidence": [
+        "the USG granted a license that would allow us to ship small amounts of H200"
+      ],
+      "set": "hard"
+    },
+    {
+      "id": "h22",
+      "expert": "skeptic",
+      "style": "paraphrase",
+      "question": "Why is it hard to tell which country the products really end up in?",
+      "evidence": [
+        "The end customer and shipping location may be different from our customers"
+      ],
+      "set": "hard"
+    },
+    {
+      "id": "h23",
+      "expert": "gooaye",
+      "style": "paraphrase",
+      "question": "Do second-hand or unofficially resold cards undercut new ones?",
+      "evidence": [
+        "increased aftermarket sales of our GPUs"
+      ],
+      "set": "hard"
+    },
+    {
+      "id": "h24",
+      "expert": "gooaye",
+      "style": "paraphrase",
+      "question": "What portion of sales comes from abroad?",
+      "evidence": [
+        "outside of the United States accounted for 31%",
+        "we generated 31% of our revenue in fiscal year 2026 from sales outside"
+      ],
+      "set": "hard"
+    },
+    {
+      "id": "h25",
+      "expert": "skeptic",
+      "style": "paraphrase",
+      "question": "How much has been set aside to fix faulty goods?",
+      "evidence": [
+        "The estimated amount of product warranty liabilities was"
+      ],
+      "set": "hard"
+    },
+    {
+      "id": "h26",
+      "expert": "skeptic",
+      "style": "paraphrase",
+      "question": "How much did stock write-downs cut into margins?",
+      "evidence": [
+        "unfavorable impact of 2.6%"
+      ],
+      "set": "hard"
+    }
+  ],
+  "labelling": "Evidence was chosen by reading the filing, then extended after reviewing the pooled top 3 passages of every ordering without their names shown."
+}

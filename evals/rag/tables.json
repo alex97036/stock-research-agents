@@ -1,0 +1,225 @@
+{
+ "as_of": "2026-12-18",
+ "questions": [
+  {
+   "id": "t01",
+   "ticker": "WMT",
+   "question": "What were grocery net sales in the Walmart U.S. segment?",
+   "evidence": [
+    "Grocery: Fiscal Years Ended January 31, 2026 $285,482"
+   ],
+   "answer_in": "text"
+  },
+  {
+   "id": "t02",
+   "ticker": "WMT",
+   "question": "How much revenue came from operations outside the United States?",
+   "evidence": [
+    "Non-U.S. operations: Fiscal Years Ended January 31, 2026 131,988",
+    "Net sales: Fiscal Years Ended January 31, 2026 $130,423"
+   ],
+   "answer_in": "text"
+  },
+  {
+   "id": "t03",
+   "ticker": "WMT",
+   "question": "What was operating lease cost for the year?",
+   "evidence": [
+    "Operating lease cost: Fiscal Years Ended January 31, 2026 $2,434"
+   ],
+   "answer_in": "text"
+  },
+  {
+   "id": "t04",
+   "ticker": "WMT",
+   "question": "How many shares were repurchased, and at what average price?",
+   "evidence": [
+    "Total number of shares repurchased: Fiscal Years Ended January 31, 2026 85.0"
+   ],
+   "answer_in": "text"
+  },
+  {
+   "id": "t05",
+   "ticker": "WMT",
+   "question": "How much are accrued wages and benefits?",
+   "evidence": [
+    "January 31, 2026 $7,878"
+   ],
+   "answer_in": "text"
+  },
+  {
+   "id": "t06",
+   "ticker": "WMT",
+   "question": "What was the operating income of the Sam's Club U.S. segment?",
+   "evidence": [
+    "Operating income: Fiscal Years Ended January 31, 2026 $2,442"
+   ],
+   "answer_in": "text"
+  },
+  {
+   "id": "t07",
+   "ticker": "WMT",
+   "question": "How much long-term debt matures in the next fiscal year?",
+   "evidence": [
+    "2027: Annual Maturities $3,542",
+    "Long-term debt due within one year $3,542"
+   ],
+   "answer_in": "text"
+  },
+  {
+   "id": "t08",
+   "ticker": "WMT",
+   "question": "How much goodwill is recorded for the Walmart International segment?",
+   "evidence": [
+    "$23,622"
+   ],
+   "answer_in": "text"
+  },
+  {
+   "id": "t09",
+   "ticker": "NVDA",
+   "question": "How much revenue came from the Data Center market?",
+   "evidence": [
+    "Data Center: Year Ended Jan 25, 2026 (In millions) $193,737"
+   ],
+   "answer_in": "text"
+  },
+  {
+   "id": "t10",
+   "ticker": "NVDA",
+   "question": "How much inventory is finished goods?",
+   "evidence": [
+    "Jan 25, 2026 (In millions) 8,774"
+   ],
+   "answer_in": "text"
+  },
+  {
+   "id": "t11",
+   "ticker": "NVDA",
+   "question": "How much stock-based compensation expense was recorded in research and development?",
+   "evidence": [
+    "Research and development: Year Ended Jan 25, 2026 4,676"
+   ],
+   "answer_in": "text"
+  },
+  {
+   "id": "t12",
+   "ticker": "NVDA",
+   "question": "What is the outstanding amount of the notes due in 2050?",
+   "evidence": [
+    "3.50% Notes Due 2050: "
+   ],
+   "answer_in": "text"
+  },
+  {
+   "id": "t13",
+   "ticker": "NVDA",
+   "question": "What is the net carrying amount of acquisition-related intangible assets?",
+   "evidence": [
+    "$3,076"
+   ],
+   "answer_in": "text"
+  },
+  {
+   "id": "t14",
+   "ticker": "NVDA",
+   "question": "How much revenue came from customers headquartered in Taiwan?",
+   "evidence": [
+    "Taiwan (2): Year Ended Jan 25, 2026 (In millions) 42,345"
+   ],
+   "answer_in": "text"
+  },
+  {
+   "id": "t15",
+   "ticker": "NVDA",
+   "question": "What was the operating income of the Graphics segment?",
+   "evidence": [
+    "Graphics $9,156"
+   ],
+   "answer_in": "text"
+  },
+  {
+   "id": "t16",
+   "ticker": "NVDA",
+   "question": "How much amortization expense is expected next fiscal year?",
+   "evidence": [
+    "2027: Future Amortization Expense $923"
+   ],
+   "answer_in": "text"
+  },
+  {
+   "id": "t17",
+   "ticker": "TSM",
+   "question": "What percentage of wafer revenue came from 3-nanometer technology?",
+   "evidence": [
+    "3-nanometer: Year ended December 31, 2023 6%",
+    "the 3-nanometer, 5-nanometer and 7-nanometer revenues represented 24%"
+   ],
+   "answer_in": "text"
+  },
+  {
+   "id": "t18",
+   "ticker": "TSM",
+   "question": "What share of net revenue came from customers in North America?",
+   "evidence": [
+    "Year ended December 31, 2025 Net Revenue 2,875,270; Year ended December 31, 2025 Percentage 75%"
+   ],
+   "answer_in": "text"
+  },
+  {
+   "id": "t19",
+   "ticker": "TSM",
+   "question": "What share of net revenue came from high performance computing?",
+   "evidence": [
+    "Year ended December 31, 2025 Net Revenue 2,192,931; Year ended December 31, 2025 Percentage 58%"
+   ],
+   "answer_in": "text"
+  },
+  {
+   "id": "t20",
+   "ticker": "TSM",
+   "question": "How many employees work in research and development?",
+   "evidence": [],
+   "answer_in": "nowhere"
+  },
+  {
+   "id": "t21",
+   "ticker": "TSM",
+   "question": "How much inventory is work in process?",
+   "evidence": [
+    "NT$ 188,014.4"
+   ],
+   "answer_in": "text"
+  },
+  {
+   "id": "t22",
+   "ticker": "TSM",
+   "question": "How much was spent on property, plant and equipment?",
+   "evidence": [
+    "were NT$949,817 million, NT$956,007 million and NT$1,272,411 million",
+    "capital expenditures of NT$1,272,411 million",
+    "2025 NT$ (1,272,410.5)"
+   ],
+   "answer_in": "text"
+  },
+  {
+   "id": "t23",
+   "ticker": "TSM",
+   "question": "What percentage of shares does the National Development Fund own?",
+   "evidence": [
+    "which owned 6.38% of TSMC",
+    " 6.38%"
+   ],
+   "answer_in": "text"
+  },
+  {
+   "id": "t24",
+   "ticker": "TSM",
+   "question": "What cash dividend per share was distributed?",
+   "evidence": [
+    "5.00001754"
+   ],
+   "answer_in": "text"
+  }
+ ]
+}
