@@ -126,6 +126,7 @@ Downloaded filings, databases and run outputs are kept out of the repository and
 
 ## Acknowledgements and licences
 
+- The code in this repository is released under the [MIT License](LICENSE).
 - [TradingAgents](https://github.com/TauricResearch/TradingAgents) by Tauric Research (Apache-2.0) is used as a separate dependency, from its `0.7.x` branch.
 - The growth-and-theme expert's rules were written for this project from public interviews; they quote no transcript and do not speak for anyone.
 - Filing text and figures come from SEC EDGAR.

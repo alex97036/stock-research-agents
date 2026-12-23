@@ -3,6 +3,8 @@ name = "stock-research"
 version = "0.1.0"
 description = "US stock fundamentals research with multiple expert agents"
 requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
 dependencies = ["beautifulsoup4>=4.15", "lxml>=6.1", "numpy>=2.4"]
 
 [project.optional-dependencies]
