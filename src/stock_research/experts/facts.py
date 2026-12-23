@@ -201,6 +201,8 @@ def build(company: dict, ticker: str, as_of: str, price: float | None,
         raise ValueError(f"{ticker}: two fiscal years ended in one calendar year")
     get = {name: {y: raw[name][e] / 1e6 for y, e in by_year.items() if e in raw[name]}
            for name in _TAGS}
+    # A revenue of exactly zero from a company with operations is a tagging error, not a figure.
+    get["revenue"] = {y: v for y, v in get["revenue"].items() if v}
     shown = sorted(by_year)[-years:]
     sheet = FactSheet(ticker, as_of, {y: by_year[y] for y in shown})
 
@@ -214,7 +216,13 @@ def build(company: dict, ticker: str, as_of: str, price: float | None,
 
     def each(formula, *names: str) -> dict[int, float]:
         common = set.intersection(*(set(get[n]) for n in names))
-        return {y: formula(*(get[n][y] for n in names)) for y in sorted(common)}
+        found = {}
+        for y in sorted(common):
+            try:
+                found[y] = formula(*(get[n][y] for n in names))
+            except ZeroDivisionError:  # a year reported as zero has no ratio
+                continue
+        return found
 
     def ratio(id: str, label: str, formula: str, function, *names: str) -> None:
         add(id, label, "%", each(function, *names), source="calculation", formula=formula)
