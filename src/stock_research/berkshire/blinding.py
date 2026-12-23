@@ -8,6 +8,7 @@ reply can be turned back exactly; quotations then still match the filing word fo
 from __future__ import annotations
 
 import re
+import threading
 from collections.abc import Callable
 
 Ask = Callable[[str, str, dict], dict]
@@ -43,6 +44,9 @@ class Blind:
         self._groups: list[tuple[str, re.Pattern]] = []
         self._hidden: dict[str, str] = {}  # spelling -> placeholder
         self._shown: dict[str, str] = {}  # placeholder -> spelling
+        # Questions are answered in parallel threads, so new placeholders are made under a lock;
+        # otherwise two spellings could get the same number.
+        self._lock = threading.Lock()
 
     def add(self, label: str, names: list[str], ticker: str) -> None:
         """``label`` starts the placeholders: Co for the company, Peer1 and so on for peers."""
@@ -56,11 +60,12 @@ class Blind:
         self._groups.append((label, re.compile(pattern)))
 
     def _placeholder(self, label: str, spelling: str) -> str:
-        if spelling not in self._hidden:
-            n = sum(p.startswith(f"[{label}-") for p in self._shown) + 1
-            self._hidden[spelling] = f"[{label}-{n}]"
-            self._shown[self._hidden[spelling]] = spelling
-        return self._hidden[spelling]
+        with self._lock:
+            if spelling not in self._hidden:
+                n = sum(p.startswith(f"[{label}-") for p in list(self._shown)) + 1
+                self._hidden[spelling] = f"[{label}-{n}]"
+                self._shown[self._hidden[spelling]] = spelling
+            return self._hidden[spelling]
 
     def hide(self, text: str) -> str:
         for label, pattern in self._groups:
@@ -75,8 +80,9 @@ class Blind:
     def show(self, value):
         """``value`` with every placeholder turned back, in any nesting of lists and dicts."""
         if isinstance(value, str):
-            return re.sub(r"\[[A-Za-z0-9]+-\d+\]", lambda m: self._shown.get(m.group(0), m.group(0)),
-                          value)
+            with self._lock:
+                shown = dict(self._shown)
+            return re.sub(r"\[[A-Za-z0-9]+-\d+\]", lambda m: shown.get(m.group(0), m.group(0)), value)
         if isinstance(value, list):
             return [self.show(v) for v in value]
         if isinstance(value, dict):
