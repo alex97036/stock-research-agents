@@ -1,0 +1,23 @@
+[project]
+name = "stock-research"
+version = "0.1.0"
+description = "US stock fundamentals research with multiple expert agents"
+requires-python = ">=3.11"
+dependencies = ["beautifulsoup4>=4.15", "lxml>=6.1", "numpy>=2.4"]
+
+[project.optional-dependencies]
+dev = ["pytest>=9", "ruff>=0.15"]
+
+[build-system]
+requires = ["setuptools>=80"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+extend-exclude = ["TradingAgents"]
