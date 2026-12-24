@@ -71,6 +71,10 @@ Known gaps are listed in each document under `docs/`, for example: an expert ans
 
 To test whether the value-investing expert behaves like the investor it is modelled on, the project rebuilt Berkshire Hathaway's large trades from 13F filings (2013–2025), restored the filings available at each decision, and looked for what preceded buys and sells. The findings were added to the expert's rules and are being checked on 24 cases not used to derive them. See [docs/berkshire-actions.md](docs/berkshire-actions.md), [docs/blind-test.md](docs/blind-test.md) and the literature review in [docs/literature.md](docs/literature.md).
 
+## Which definition of a good tech company holds up?
+
+Eight published definitions of a good company (quality minus junk, gross profitability, Piotroski's F-score, the magic formula, traits of Berkshire's holdings, an R&D-adjusted return, revenue growth, and this project's own six standards) were computed from SEC filings for the 30 largest US tech companies of each year from 2010 to 2021, acquired and delisted ones included, and compared with what became of each company five years later. Thresholds were fixed before the run. Most quality definitions separate later winners from losers by 15 to 23 points, the R&D-adjusted return by 37 to 53, and growth alone not at all; yet today's return on capital by itself does better than all of them, which says that high returns persist more than that any definition adds to them. See [docs/tech-choice.md](docs/tech-choice.md).
+
 ## Repository layout
 
 ```
@@ -79,6 +83,7 @@ src/stock_research/
   history/    point-in-time financial database
   experts/    fact sheets, expert agents, contrarian, panel and report
   berkshire/  13F parsing, trade reconstruction, blind test
+  tech/       tech sample, eight good-company definitions, five-year outcomes
 tests/        unit tests (no network, no models)
 evals/        evaluation scripts and labelled question sets
 docs/         design notes, acceptance criteria and results (Traditional Chinese)
