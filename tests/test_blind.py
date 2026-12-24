@@ -82,3 +82,21 @@ def test_a_peer_without_a_price_at_the_time_is_left_out(tmp_path, monkeypatch):
     def price(ticker, as_of):
         raise LookupError(f"no share price of {ticker} was found for {as_of}")
     assert peers.load(["CABO"], "2015-03-31", {"CABO": 1}, tmp_path, price) == []
+
+
+def test_hiding_from_many_threads_gives_each_spelling_its_own_placeholder():
+    import sys
+    from concurrent.futures import ThreadPoolExecutor
+
+    made = Blind()
+    made.add("Co", [f"Firm{i} Alpha" for i in range(60)], "ZZZ")
+    texts = [f"Firm{i} Alpha reported" for i in range(60)] * 4
+    interval = sys.getswitchinterval()
+    sys.setswitchinterval(1e-6)  # switch threads often, so a race shows up
+    try:
+        with ThreadPoolExecutor(max_workers=8) as pool:
+            hidden = list(pool.map(made.hide, texts))
+    finally:
+        sys.setswitchinterval(interval)
+    assert len({h.split()[0] for h in hidden}) == 60
+    assert [made.show(h) for h in hidden] == texts
