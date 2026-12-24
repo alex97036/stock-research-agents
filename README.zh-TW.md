@@ -54,7 +54,7 @@
 
 ## 波克夏交易的研究
 
-為了檢驗價值投資專家是否真的接近其參考的投資人，本專案由 13F 申報還原波克夏 2013 至 2025 年的大額交易，讀取每次決定當時已公布的財報，找出買進與賣出前常見的情況，再把發現加入專家規則，並以 24 個未參與歸納的案例盲測。詳見 [docs/berkshire-actions.md](docs/berkshire-actions.md)、[docs/blind-test.md](docs/blind-test.md)，以及前人研究整理 [docs/literature.md](docs/literature.md)。
+為了檢驗價值投資專家是否真的接近其參考的投資人，本專案由 13F 申報還原波克夏 2013 至 2025 年的大額交易，讀取每次決定當時已公布的財報，找出買進與賣出前常見的情況，再把發現加入專家規則，並以 24 個未參與歸納的案例盲測。結果新規則並未比舊規則更能分開波克夏的買進與賣出（區分度 0.00 對 −0.25，未達事先定的 0.5），96 次判斷中沒有一次正面；即使隱去名稱，模型仍認出全部 24 家公司，因此結果可能受模型記憶影響。詳見 [docs/berkshire-actions.md](docs/berkshire-actions.md)、[docs/blind-test.md](docs/blind-test.md)，以及前人研究整理 [docs/literature.md](docs/literature.md)。
 
 ## 目錄
 

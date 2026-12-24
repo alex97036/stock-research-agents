@@ -69,7 +69,7 @@ Known gaps are listed in each document under `docs/`, for example: an expert ans
 
 ## Research on Berkshire Hathaway's trades
 
-To test whether the value-investing expert behaves like the investor it is modelled on, the project rebuilt Berkshire Hathaway's large trades from 13F filings (2013–2025), restored the filings available at each decision, and looked for what preceded buys and sells. The findings were added to the expert's rules and are being checked on 24 cases not used to derive them. See [docs/berkshire-actions.md](docs/berkshire-actions.md), [docs/blind-test.md](docs/blind-test.md) and the literature review in [docs/literature.md](docs/literature.md).
+To test whether the value-investing expert behaves like the investor it is modelled on, the project rebuilt Berkshire Hathaway's large trades from 13F filings (2013–2025), restored the filings available at each decision, and looked for what preceded buys and sells. The findings were added to the expert's rules and checked in a blind test of 24 cases not used to derive them. The new rules did not separate Berkshire's buys from its sells better than the old ones (separation 0.00 against −0.25, below the pre-set margin of 0.5), the expert gave no favourable view in 96 judgements, and the model recognised all 24 companies despite hidden names, so the result may reflect its memory. See [docs/berkshire-actions.md](docs/berkshire-actions.md), [docs/blind-test.md](docs/blind-test.md) and the literature review in [docs/literature.md](docs/literature.md).
 
 ## Repository layout
 
