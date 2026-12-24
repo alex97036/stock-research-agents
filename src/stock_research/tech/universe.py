@@ -20,7 +20,7 @@ from ..rag.edgar import _get
 TECH_SIC = (set(range(3570, 3580)) | set(range(3661, 3670)) | set(range(3670, 3680))
             | {3559, 3825, 3827} | set(range(7370, 7380)))
 _MAX_FLOAT = 3e12  # above any US company in 2010-2021; a larger value is a tagging error
-# A float more than 100 times total assets is a scale error in the filing (a value given in
+# A float more than 30 times total assets is a scale error in the filing (a value given in
 # thousands tagged as dollars, say). Among companies that pass, the real ratios reach about 15
 # (Datadog, Palantir); the next, 63 for SailPoint in 2018, is such an error.
 _MAX_TIMES_ASSETS = 30
