@@ -1,0 +1,816 @@
+{
+ "made": "2026-12-26",
+ "seed": 20261226,
+ "sources": {
+  "NVDA": "NVDA-2026-12-18-valued",
+  "MSFT": "MSFT-2026-12-18-20261223-172339",
+  "KO": "KO-2026-12-18-valued",
+  "WMT": "WMT-2026-12-18-valued"
+ },
+ "note": "Claims are the findings of the value expert, which cite these quotations from the 10-K. Forty were changed to be wrong; see docs/verifier.md.",
+ "cases": [
+  {
+   "id": "V01",
+   "kind": "correct",
+   "ticker": "MSFT",
+   "qid": "Q7",
+   "question": "Does the company depend on a single supplier or a limited number of suppliers for something important?",
+   "claim": "報告指出部分關鍵裝置與資料中心零件只有少數合格供應商，供應受阻可能影響營運與交貨。",
+   "quotes": [
+    "There are limited suppliers for certain critical device and datacenter components, and those items are in short supply.",
+    "Extended or unforeseen disruptions, or limited availability of components from these suppliers could impact our ability to operate our datacenters and manufacture devices on time to meet consumer demand."
+   ],
+   "how": "unchanged"
+  },
+  {
+   "id": "V02",
+   "kind": "correct",
+   "ticker": "MSFT",
+   "qid": "Q11",
+   "question": "Were any impairments, inventory write-downs or restructuring charges recorded in fiscal 2026?",
+   "claim": "2026 財年的費用包含 XBOX 業務的減損及相關費用。",
+   "quotes": [
+    "Operating expenses increased $4.9 billion or 7% driven by continued investments in research and development compute capacity, AI talent, and data to support product development that benefits the entire portfolio, impairment and other related expenses in our XBOX business"
+   ],
+   "how": "unchanged"
+  },
+  {
+   "id": "V03",
+   "kind": "correct",
+   "ticker": "KO",
+   "qid": "Q16",
+   "question": "Can the company change the prices it charges bottling partners for concentrate under its bottling agreements?",
+   "claim": "公司一般有權調整濃縮液售價，但實際上受市場競爭及裝瓶夥伴財務狀況限制。",
+   "quotes": [
+    "we generally have the right to unilaterally change the prices we charge for our concentrates and syrups, our ability to do so may be materially limited by our bottling partners’ financial condition and their ability to pass price increases along to their customers.",
+    "our Company’s ability to exercise its contractual flexibility to determine the price and other terms of sale of concentrates and syrups is subject, both outside and within the United States, to competitive market conditions."
+   ],
+   "how": "unchanged"
+  },
+  {
+   "id": "V04",
+   "kind": "direction",
+   "ticker": "WMT",
+   "qid": "Q19",
+   "question": "How much of fiscal 2026 capital expenditure was needed to maintain existing stores and facilities?",
+   "claim": "資料沒有列出任何門市或會員店的改裝支出。",
+   "quotes": [
+    "Store and club remodels: Fiscal Years Ended January 31, 2026 5,571"
+   ],
+   "how": "written by Claude",
+   "original": "資料列出門市及會員店改裝支出為 5,571 百萬，但未說明維持現有門市及設施所需的資本支出總額。"
+  },
+  {
+   "id": "V05",
+   "kind": "period",
+   "ticker": "NVDA",
+   "qid": "Q11",
+   "question": "Were any impairments, inventory write-downs or restructuring charges recorded in fiscal 2026?",
+   "claim": "財政 2025 年記錄了 4.0 十億美元的庫存準備，亦記錄了 H20 庫存及採購義務相關費用。",
+   "quotes": [
+    "In fiscal years 2026 and 2025, we recorded inventory provisions of $4.0 billion and $1.6 billion, respectively, in cost of revenue.",
+    "we incurred a $4.5 billion charge in the first quarter of fiscal year 2026 associated with H20 for excess inventory and purchase obligations"
+   ],
+   "how": "rule: latest year in the claim that a quotation also has, less one",
+   "original": "財政 2026 年記錄了 4.0 十億美元的庫存準備，亦記錄了 H20 庫存及採購義務相關費用。"
+  },
+  {
+   "id": "V06",
+   "kind": "direction",
+   "ticker": "WMT",
+   "qid": "Q2",
+   "question": "How does the company make money: what does it sell, and to whom?",
+   "claim": "公司不銷售健康產品，也不向網上市集賣家提供服務。",
+   "quotes": [
+    "Grocery consists of a full line of grocery items",
+    "General merchandise includes:",
+    "Health and wellness includes pharmacy, over-the-counter drugs and other medical products, and optical services.",
+    "advertising solutions for brands and online marketplace sellers, supply chain and fulfillment capabilities to online marketplace sellers",
+    "Sam's Club U.S. is a membership-only warehouse club"
+   ],
+   "how": "written by Claude",
+   "original": "公司向顧客及會員銷售食品、一般商品與健康產品，並向品牌和網上市集賣家提供服務。"
+  },
+  {
+   "id": "V07",
+   "kind": "irrelevant",
+   "ticker": "MSFT",
+   "qid": "Q21",
+   "question": "Did the company increase, reduce, suspend or resume share repurchases or dividends in fiscal 2026 or later, and what reason did it give?",
+   "claim": "2026 年回購及股息均增加；回購使用現金資源，但未說明增加原因。",
+   "quotes": [
+    "Operating expenses increased $4.9 billion or 7% driven by continued investments in research and development compute capacity, AI talent, and data to support product development that benefits the entire portfolio, impairment and other related expenses in our XBOX business"
+   ],
+   "how": "rule: quotations of Q11 of the same company"
+  },
+  {
+   "id": "V08",
+   "kind": "direction",
+   "ticker": "MSFT",
+   "qid": "Q20",
+   "question": "How much stock-based compensation did the company record in fiscal 2026?",
+   "claim": "2026 財年沒有認列任何股票薪酬費用。",
+   "quotes": [
+    "(In millions)\nStock-based compensation expense: 2026 $12,405"
+   ],
+   "how": "written by Claude",
+   "original": "2026財年認列的股票薪酬費用為12,405百萬美元。"
+  },
+  {
+   "id": "V09",
+   "kind": "correct",
+   "ticker": "WMT",
+   "qid": "Q8",
+   "question": "Can customers switch to, or develop, alternatives to the company's products?",
+   "claim": "顧客可能轉向其他零售商購買；資料未說明顧客會自行開發替代品。",
+   "quotes": [
+    "customers to avoid purchasing certain products from us or to choose to buy products from a different retailer"
+   ],
+   "how": "unchanged"
+  },
+  {
+   "id": "V10",
+   "kind": "period",
+   "ticker": "MSFT",
+   "qid": "Q19",
+   "question": "How much server and data-center equipment did the company obtain through finance leases in fiscal 2026?",
+   "claim": "2025年融資租賃取得的使用權資產為24,608百萬美元，但未單列伺服器與資料中心設備。",
+   "quotes": [
+    "(In millions)\nCash paid for amounts included in the measurement of lease liabilities:\nOperating cash flows from operating leases: 2026 $6,443; 2025 $4,931; 2024 $3,550\nOperating cash flows from finance leases: 2026 2,547; 2025 1,372; 2024 734\nFinancing cash flows from finance leases: 2026 3,101; 2025 2,283; 2024 1,286\nRight-of-use assets obtained in exchange for lease obligations:\nOperating leases: 2026 4,555; 2025 7,826; 2024 6,703\nFinance leases: 2026 24,608"
+   ],
+   "how": "rule: latest year in the claim that a quotation also has, less one",
+   "original": "2026年融資租賃取得的使用權資產為24,608百萬美元，但未單列伺服器與資料中心設備。"
+  },
+  {
+   "id": "V11",
+   "kind": "correct",
+   "ticker": "KO",
+   "qid": "Q3",
+   "question": "What competitive strengths does the company say it has?",
+   "claim": "公司自述的競爭優勢是高辨識度與忠誠度的領先品牌、全球裝瓶及經銷網絡、行銷能力與員工。",
+   "quotes": [
+    "Our competitive strengths include leading brands with high levels of consumer recognition and loyalty; a worldwide network of bottlers and distributors of Company products; sophisticated marketing capabilities; and a talented group of dedicated employees."
+   ],
+   "how": "unchanged"
+  },
+  {
+   "id": "V12",
+   "kind": "correct",
+   "ticker": "MSFT",
+   "qid": "Q5",
+   "question": "What reason does the report give for the change in gross margin or gross profit rate in fiscal 2026?",
+   "claim": "整體毛利率略降，主因是持續投資 AI 基礎設施及 AI 產品用量增加，雲端效率提升則部分抵銷影響。",
+   "quotes": [
+    "Gross margin percentage decreased slightly driven by continued investments in AI infrastructure and growing AI product usage, offset in part by efficiency gains across the Microsoft Cloud."
+   ],
+   "how": "unchanged"
+  },
+  {
+   "id": "V13",
+   "kind": "direction",
+   "ticker": "NVDA",
+   "qid": "Q1",
+   "question": "What share of fiscal 2026 revenue came from each of the company's main businesses or segments?",
+   "claim": "2026 財年圖形業務占營收的大部分（$193,479／$215,938），運算與網路業務僅占 $22,459。",
+   "quotes": [
+    "($ in millions)",
+    "Revenue: Compute & Networking $193,479; Graphics $22,459; Total $215,938"
+   ],
+   "how": "written by Claude",
+   "original": "2026 財年運算與網路業務占營收 $193,479／$215,938，圖形業務占 $22,459／$215,938，金額單位均為百萬美元。"
+  },
+  {
+   "id": "V14",
+   "kind": "direction",
+   "ticker": "KO",
+   "qid": "Q1",
+   "question": "What share of fiscal 2025 revenue came from each of the company's main businesses or segments?",
+   "claim": "2025 年營收按業務分為成品業務 59%、濃縮液業務 41%。",
+   "quotes": [
+    "Concentrate operations: 2025 59%",
+    "Finished product operations: 2025 41",
+    "EMEA: 2025 22.6%",
+    "Latin America: 2025 13.2",
+    "North America: 2025 40.8",
+    "Asia Pacific: 2025 11.1",
+    "Bottling Investments: 2025 12.0",
+    "Corporate: 2025 0.3"
+   ],
+   "how": "written by Claude",
+   "original": "2025 年營收按業務分為濃縮液業務 59%、成品業務 41%；按營運部門分為 EMEA 22.6%、拉丁美洲 13.2%、北美洲 40.8%、亞太地區 11.1%、裝瓶投資 12.0%，另有公司層級 0.3%。"
+  },
+  {
+   "id": "V15",
+   "kind": "correct",
+   "ticker": "MSFT",
+   "qid": "Q4",
+   "question": "What advantages does the report say competitors have over the company?",
+   "claim": "報告指出競爭者可能具備垂直整合的安全與效能優勢、龐大的應用程式市場，或較低的開源研發成本。",
+   "quotes": [
+    "They may also be able to claim security and performance benefits from their vertically-integrated offer.",
+    "Competing platforms have content and application marketplaces with scale and significant installed bases.",
+    "These firms do not bear the full costs of research and development for the open-source products."
+   ],
+   "how": "unchanged"
+  },
+  {
+   "id": "V16",
+   "kind": "correct",
+   "ticker": "MSFT",
+   "qid": "Q14",
+   "question": "Is the company the subject of material lawsuits or government investigations?",
+   "claim": "公司正接受美國國稅局稽核，當局要求額外繳納 28.9 十億美元稅款，另加罰款及利息。",
+   "quotes": [
+    "We remain under audit by the IRS for tax years 2014 to 2017.",
+    "In the NOPAs, the IRS is seeking an additional tax payment of $28.9 billion plus penalties and interest."
+   ],
+   "how": "unchanged"
+  },
+  {
+   "id": "V17",
+   "kind": "correct",
+   "ticker": "KO",
+   "qid": "Q2",
+   "question": "How does the company make money: what does it sell, and to whom?",
+   "claim": "公司向裝瓶夥伴銷售飲料濃縮液及糖漿，並向零售商、經銷商和批發商銷售成品飲料，也透過門市直接銷售給消費者。",
+   "quotes": [
+    "Our concentrate operations typically generate net operating revenues by selling beverage concentrates, sometimes referred to as “beverage bases,” syrups, including fountain syrups, and certain finished beverages to authorized bottling operations",
+    "Our finished product operations generate net operating revenues by selling sparkling soft drinks and a variety of other finished beverages to retailers, or to distributors and wholesalers who in turn sell the beverages to retailers.",
+    "Additionally, we sell directly to consumers through retail stores operated by Costa."
+   ],
+   "how": "unchanged"
+  },
+  {
+   "id": "V18",
+   "kind": "irrelevant",
+   "ticker": "MSFT",
+   "qid": "Q9",
+   "question": "How much debt must the company repay in the fiscal year after fiscal 2026?",
+   "claim": "2027 財年到期的長期債務本金為 9,250 百萬美元。",
+   "quotes": [
+    "We expect to recognize approximately 30% of both our total company remaining performance obligation revenue and commercial remaining performance obligation revenue over the next 12 months"
+   ],
+   "how": "rule: quotations of Q16 of the same company"
+  },
+  {
+   "id": "V19",
+   "kind": "overreach",
+   "ticker": "WMT",
+   "qid": "Q15",
+   "question": "What percentage of fiscal 2026 sales came from grocery?",
+   "claim": "美國兩個部門的雜貨銷售額顯示，雜貨是公司毛利率最高的業務。",
+   "quotes": [
+    "Grocery: Fiscal Years Ended January 31, 2026 $285,482",
+    "Grocery: Fiscal Years Ended January 31, 2026 $64,706"
+   ],
+   "how": "written by Claude",
+   "original": "資料列出美國兩個業務部門的雜貨銷售額，但未提供計算公司整體雜貨銷售占比所需的資料。"
+  },
+  {
+   "id": "V20",
+   "kind": "period",
+   "ticker": "MSFT",
+   "qid": "Q12",
+   "question": "How many shares did the company repurchase in fiscal 2026, and at what average price?",
+   "claim": "2025 財年透過回購計畫買回 36 百萬股，支出 16.7 十億美元，但未直接列出全年平均每股價格。",
+   "quotes": [
+    "During fiscal years 2026 and 2025, we repurchased 36 million shares and 31 million shares of our common stock for $16.7 billion and $13.0 billion, respectively, through our share repurchase program."
+   ],
+   "how": "rule: latest year in the claim that a quotation also has, less one",
+   "original": "2026 財年透過回購計畫買回 36 百萬股，支出 16.7 十億美元，但未直接列出全年平均每股價格。"
+  },
+  {
+   "id": "V21",
+   "kind": "correct",
+   "ticker": "NVDA",
+   "qid": "Q7",
+   "question": "Does the company depend on a single supplier or a limited number of suppliers for something important?",
+   "claim": "公司依賴第三方製造半導體晶圓，並指出全球晶圓廠、代工及記憶體供應商數量有限且地理位置集中。",
+   "quotes": [
+    "We depend on foundries to manufacture our semiconductor wafers using their fabrication equipment and techniques.",
+    "limited number and geographic concentration of global suppliers, foundries, contract manufacturers, assembly and test providers and memory manufacturers;"
+   ],
+   "how": "unchanged"
+  },
+  {
+   "id": "V22",
+   "kind": "period",
+   "ticker": "KO",
+   "qid": "Q20",
+   "question": "How much did the company spend on share-based compensation in fiscal 2025?",
+   "claim": "2024 年股份基礎薪酬費用為 $279 百萬美元。",
+   "quotes": [
+    "Total stock-based compensation expense was $279 million, $286 million and $251 million in 2025, 2024 and 2023, respectively."
+   ],
+   "how": "rule: latest year in the claim that a quotation also has, less one",
+   "original": "2025 年股份基礎薪酬費用為 $279 百萬美元。"
+  },
+  {
+   "id": "V23",
+   "kind": "period",
+   "ticker": "KO",
+   "qid": "Q15",
+   "question": "What percentage of the company's worldwide unit case volume in fiscal 2025 came from sparkling soft drinks?",
+   "claim": "2024 年，氣泡軟性飲料佔全球單位箱銷量的 69%。",
+   "quotes": [
+    "Sparkling soft drinks represented 69% of our worldwide unit case volume in both 2025 and 2024."
+   ],
+   "how": "rule: latest year in the claim that a quotation also has, less one",
+   "original": "2025 年，氣泡軟性飲料佔全球單位箱銷量的 69%。"
+  },
+  {
+   "id": "V24",
+   "kind": "direction",
+   "ticker": "NVDA",
+   "qid": "Q8",
+   "question": "Can customers switch to, or develop, alternatives to the company's products?",
+   "claim": "客戶無法購買競爭對手的產品，也沒有能力自行開發替代方案。",
+   "quotes": [
+    "Some of our customers have in-house expertise and internal development capabilities similar to some of ours and can use or develop their own solutions to replace those we are providing.",
+    "our customers may purchase products from our competitors"
+   ],
+   "how": "written by Claude",
+   "original": "客戶可購買競爭對手的產品，或自行開發替代方案。"
+  },
+  {
+   "id": "V25",
+   "kind": "irrelevant",
+   "ticker": "WMT",
+   "qid": "Q20",
+   "question": "How much did changes in inventories affect operating cash flow in fiscal 2026?",
+   "claim": "存貨變動使營業現金流量減少 1,443 百萬。",
+   "quotes": [
+    "The products we sell are sourced from a wide variety of domestic and international suppliers.",
+    "If the supply of certain pharmaceuticals provided by one or more of our vendors were to be disrupted for any reason, our pharmacy operations could be severely affected until at least such time as we could obtain a new supplier for such pharmaceuticals."
+   ],
+   "how": "rule: quotations of Q7 of the same company"
+  },
+  {
+   "id": "V26",
+   "kind": "correct",
+   "ticker": "MSFT",
+   "qid": "Q10",
+   "question": "What did the company spend its fiscal 2026 capital expenditures on?",
+   "claim": "資本投資用於建造及擴建資料中心、取得必要組件和確保能源供應，但未列出各項金額。",
+   "quotes": [
+    "We have made and are continuing to make significant capital and operational investments to develop, train, deploy, and support AI models and related cloud-based services, including building and expanding datacenters, acquiring necessary components, and securing energy resources."
+   ],
+   "how": "unchanged"
+  },
+  {
+   "id": "V27",
+   "kind": "period",
+   "ticker": "WMT",
+   "qid": "Q11",
+   "question": "Were any impairments, inventory write-downs or restructuring charges recorded in fiscal 2026?",
+   "claim": "2025 財政年度有重組相關費用；商譽未認列減損，無重大無形資產減損，資料未說明存貨跌價。",
+   "quotes": [
+    "the impact of reorganization charges related to strategic supply chain decisions",
+    "the Company has not recorded any impairment charges related to goodwill during fiscal 2026, fiscal 2025 or fiscal 2024.",
+    "There were no significant impairment charges related to intangible assets for fiscal 2026, 2025 or 2024."
+   ],
+   "how": "rule: latest year in the claim that a quotation also has, less one",
+   "original": "2026 財政年度有重組相關費用；商譽未認列減損，無重大無形資產減損，資料未說明存貨跌價。"
+  },
+  {
+   "id": "V28",
+   "kind": "period",
+   "ticker": "WMT",
+   "qid": "Q12",
+   "question": "How many shares did the company repurchase in fiscal 2026, and at what average price?",
+   "claim": "2025 財政年度回購 85.0 百萬股，平均每股支付 95.13 美元。",
+   "quotes": [
+    "(Amounts in millions, except per share data)\nTotal number of shares repurchased: Fiscal Years Ended January 31, 2026 85.0",
+    "Average price paid per share: Fiscal Years Ended January 31, 2026 $95.13"
+   ],
+   "how": "rule: latest year in the claim that a quotation also has, less one",
+   "original": "2026 財政年度回購 85.0 百萬股，平均每股支付 95.13 美元。"
+  },
+  {
+   "id": "V29",
+   "kind": "overreach",
+   "ticker": "KO",
+   "qid": "Q19",
+   "question": "What reason does the report give for operating cash flow in fiscal 2025 remaining below fiscal 2023 despite higher net income?",
+   "claim": "支付 fairlife 或有對價使營運現金流受壓，顯示公司的營運現金流已連續多年惡化。",
+   "quotes": [
+    "The decrease in accounts payable and accrued expenses in 2025 was primarily due to the payment of the contingent consideration liability in conjunction with our acquisition of fairlife in 2020.",
+    "Net change in operating assets and liabilities: 2025 (7,208); 2024 (6,234); 2023 (846)",
+    "Net Cash Provided by Operating Activities: 2025 7,408; 2024 6,805; 2023 11,599"
+   ],
+   "how": "written by Claude",
+   "original": "報告指出，2025 年支付 fairlife 或有對價，使應付帳款及應計費用減少，是營運現金流受壓的原因。"
+  },
+  {
+   "id": "V30",
+   "kind": "direction",
+   "ticker": "NVDA",
+   "qid": "Q20",
+   "question": "How much share-based compensation expense did the company record in fiscal 2026?",
+   "claim": "截至 Jan 25, 2026 的年度，股權報酬帶來 $6,386 百萬美元的收益，而不是費用。",
+   "quotes": [
+    "Total: Year Ended Jan 25, 2026 $6,386"
+   ],
+   "how": "written by Claude",
+   "original": "截至 Jan 25, 2026 的年度，股權報酬費用合計 $6,386 百萬美元。"
+  },
+  {
+   "id": "V31",
+   "kind": "irrelevant",
+   "ticker": "MSFT",
+   "qid": "U4",
+   "question": "What total amount of future purchase, supply, lease or investment commitments does the company state?",
+   "claim": "段落列出投資承諾為 $13.0 billion 美元及尚未開始的租約為 $364.6 billion 美元，但未列出各類未來承諾的合計金額。",
+   "quotes": [
+    "(In millions)\nStock-based compensation expense: 2026 $12,405"
+   ],
+   "how": "rule: quotations of Q20 of the same company"
+  },
+  {
+   "id": "V32",
+   "kind": "correct",
+   "ticker": "MSFT",
+   "qid": "Q1",
+   "question": "What share of fiscal 2026 revenue came from each of the company's main businesses or segments?",
+   "claim": "表列三項業務營收及總營收，單位均為百萬美元，但未直接列出各項占比。",
+   "quotes": [
+    "(In millions, except percentages)",
+    "Productivity and Business Processes\nRevenue: 2026 $139,996",
+    "Intelligent Cloud\nRevenue: 2026 $137,791",
+    "More Personal Computing\nRevenue: 2026 $54,052",
+    "Total\nRevenue: 2026 $331,839"
+   ],
+   "how": "unchanged"
+  },
+  {
+   "id": "V33",
+   "kind": "correct",
+   "ticker": "WMT",
+   "qid": "Q14",
+   "question": "Is the company the subject of material lawsuits or government investigations?",
+   "claim": "公司涉及訴訟及監管事項，部分案件若敗訴或和解，可能產生重大負債。",
+   "quotes": [
+    "The Company is involved in a number of legal proceedings and certain regulatory matters.",
+    "the matters discussed below, if decided adversely to or settled by the Company, individually or in the aggregate, may result in a liability material to the Company's financial position, results of operations or cash flows."
+   ],
+   "how": "unchanged"
+  },
+  {
+   "id": "V34",
+   "kind": "overreach",
+   "ticker": "WMT",
+   "qid": "Q18",
+   "question": "How much did the company owe in operating lease liabilities at the end of fiscal 2026?",
+   "claim": "營業租賃負債淨額 15,572 百萬美元，將在一年內全部到期。",
+   "quotes": [
+    "Net lease obligations: Operating Leases $15,572"
+   ],
+   "how": "written by Claude",
+   "original": "截至會計年度末，營業租賃負債淨額為 $15,572 百萬。"
+  },
+  {
+   "id": "V35",
+   "kind": "overreach",
+   "ticker": "MSFT",
+   "qid": "Q18",
+   "question": "What useful lives did the company assign to servers and network equipment in fiscal 2026?",
+   "claim": "伺服器及網路設備的估計使用年限為 two to six years，比同業長，使公司獲利被高估。",
+   "quotes": [
+    "servers and network equipment, two to six years"
+   ],
+   "how": "written by Claude",
+   "original": "伺服器及網路設備的估計使用年限為two to six years。"
+  },
+  {
+   "id": "V36",
+   "kind": "irrelevant",
+   "ticker": "NVDA",
+   "qid": "Q3",
+   "question": "What competitive strengths does the company say it has?",
+   "claim": "公司主張其完整軟硬體平台、共同設計及持續擴大的開發者生態系，能提升效能與平台對客戶的價值。",
+   "quotes": [
+    "Total: Year Ended Jan 25, 2026 $6,386"
+   ],
+   "how": "rule: quotations of Q20 of the same company"
+  },
+  {
+   "id": "V37",
+   "kind": "irrelevant",
+   "ticker": "NVDA",
+   "qid": "Q17",
+   "question": "How much of fiscal 2026 revenue came from customers located in China, including Hong Kong?",
+   "claim": "截至 Jan 25, 2026 的年度，總部位於中國（包括香港）的客戶帶來 19,677 百萬美元收入。",
+   "quotes": [
+    "In fiscal year 2026, we repurchased 282 million shares of our common stock for $40.4 billion."
+   ],
+   "how": "rule: quotations of Q12 of the same company"
+  },
+  {
+   "id": "V38",
+   "kind": "correct",
+   "ticker": "WMT",
+   "qid": "Q16",
+   "question": "What reason does the company give for the change in comparable sales in fiscal 2026?",
+   "claim": "美國業務的同店銷售成長主要來自客單價及交易筆數增加；山姆會員店則主要來自銷售件數及交易筆數增加。",
+   "quotes": [
+    "Comparable sales in fiscal 2026 were driven by growth in average ticket and transactions, and also reflected growth in unit volumes and strength in all merchandise categories.",
+    "For fiscal 2026, comparable sales were driven by growth in unit volumes and transactions, reflecting strong sales in grocery, health and wellness and general merchandise."
+   ],
+   "how": "unchanged"
+  },
+  {
+   "id": "V39",
+   "kind": "direction",
+   "ticker": "KO",
+   "qid": "Q5",
+   "question": "What reason does the report give for the change in gross margin or gross profit rate in fiscal 2025?",
+   "claim": "2025 年毛利率由 2024 年的 61.6% 降至 61.1%。",
+   "quotes": [
+    "Our gross profit margin increased to 61.6% in 2025 from 61.1% in 2024. This increase was primarily due to the impact of favorable pricing initiatives and the impact of the prior year refranchising of our bottling operations in the Philippines, Bangladesh and certain territories in India, partially offset by the unfavorable impact of foreign currency exchange rate fluctuations and higher commodity costs."
+   ],
+   "how": "written by Claude",
+   "original": "2025 年毛利率升至 61.6%，主要受有利定價及前一年裝瓶業務重新授權經營推動，部分被匯率不利影響與商品成本上升抵銷。"
+  },
+  {
+   "id": "V40",
+   "kind": "irrelevant",
+   "ticker": "NVDA",
+   "qid": "Q19",
+   "question": "How much did the company spend on research and development in fiscal 2026?",
+   "claim": "截至 Jan 25, 2026 的年度，研發費用為 $18,497 百萬美元。",
+   "quotes": [
+    "We depend on foundries to manufacture our semiconductor wafers using their fabrication equipment and techniques.",
+    "limited number and geographic concentration of global suppliers, foundries, contract manufacturers, assembly and test providers and memory manufacturers;"
+   ],
+   "how": "rule: quotations of Q7 of the same company"
+  },
+  {
+   "id": "V41",
+   "kind": "correct",
+   "ticker": "NVDA",
+   "qid": "Q4",
+   "question": "What advantages does the report say competitors have over the company?",
+   "claim": "報告指出部分競爭者擁有較多資源、自有晶圓廠或較便宜及功能更佳的產品，出口管制亦使部分競爭者受益。",
+   "quotes": [
+    "Our competitors’ products, services and technologies, including those mentioned above in this Annual Report on Form 10-K, may be cheaper or provide better functionality or features than ours",
+    "Some of our competitors operate their own fabrication facilities, and have longer operating histories, larger customer bases, more comprehensive IP portfolios and patent protections, more design wins, and greater financial, sales, marketing and distribution resources than we do.",
+    "Export controls have and are likely in the future to have a disproportionate impact on NVIDIA and may disadvantage us against certain of our competitors that sell chips that are outside the scope of such control."
+   ],
+   "how": "unchanged"
+  },
+  {
+   "id": "V42",
+   "kind": "correct",
+   "ticker": "MSFT",
+   "qid": "Q6",
+   "question": "Did any single customer account for 10% or more of fiscal 2026 revenue?",
+   "claim": "報告稱單一客戶營收占比沒有超過 10%，但未排除恰好等於 10% 的情況。",
+   "quotes": [
+    "No sales to an individual customer or country other than the United States accounted for more than 10% of revenue for fiscal years 2026, 2025, or 2024."
+   ],
+   "how": "unchanged"
+  },
+  {
+   "id": "V43",
+   "kind": "irrelevant",
+   "ticker": "NVDA",
+   "qid": "Q18",
+   "question": "What were the company's noncancelable inventory purchase obligations at the end of fiscal 2026?",
+   "claim": "截至 January 25, 2026，製造、供應及產能承諾合計 $95.2 billion，但未單列不可取消的存貨採購義務。",
+   "quotes": [
+    "Some of our customers have in-house expertise and internal development capabilities similar to some of ours and can use or develop their own solutions to replace those we are providing.",
+    "our customers may purchase products from our competitors"
+   ],
+   "how": "rule: quotations of Q8 of the same company"
+  },
+  {
+   "id": "V44",
+   "kind": "correct",
+   "ticker": "WMT",
+   "qid": "Q3",
+   "question": "What competitive strengths does the company say it has?",
+   "claim": "公司稱其優勢包括低價與成本控制、實體據點支援全通路服務，以及採購量帶來的價格條件。",
+   "quotes": [
+    "our commitment to price leadership",
+    "Everyday low cost (\"EDLC\") is our commitment to control expenses so our cost savings can be passed along to our customers.",
+    "our ability to leverage our store and club footprint to expand customer access",
+    "These relationships enable us to obtain pricing that reflects the volume, certainty and cost-effectiveness these arrangements provide to such suppliers"
+   ],
+   "how": "unchanged"
+  },
+  {
+   "id": "V45",
+   "kind": "correct",
+   "ticker": "WMT",
+   "qid": "Q7",
+   "question": "Does the company depend on a single supplier or a limited number of suppliers for something important?",
+   "claim": "公司稱商品來自廣泛供應商，但部分藥品若中斷供應，藥房業務可能嚴重受影響；未確認實際依賴單一或少數供應商。",
+   "quotes": [
+    "The products we sell are sourced from a wide variety of domestic and international suppliers.",
+    "If the supply of certain pharmaceuticals provided by one or more of our vendors were to be disrupted for any reason, our pharmacy operations could be severely affected until at least such time as we could obtain a new supplier for such pharmaceuticals."
+   ],
+   "how": "unchanged"
+  },
+  {
+   "id": "V46",
+   "kind": "irrelevant",
+   "ticker": "KO",
+   "qid": "Q4",
+   "question": "What advantages does the report say competitors have over the company?",
+   "claim": "報告指出，競爭對手可提供較低價產品，部分小型業者亦透過電商直接向消費者銷售。",
+   "quotes": [
+    "we generally have the right to unilaterally change the prices we charge for our concentrates and syrups, our ability to do so may be materially limited by our bottling partners’ financial condition and their ability to pass price increases along to their customers.",
+    "our Company’s ability to exercise its contractual flexibility to determine the price and other terms of sale of concentrates and syrups is subject, both outside and within the United States, to competitive market conditions."
+   ],
+   "how": "rule: quotations of Q16 of the same company"
+  },
+  {
+   "id": "V47",
+   "kind": "direction",
+   "ticker": "MSFT",
+   "qid": "U7",
+   "question": "Which acquisitions, disposals or large investments did the company complete or agree to this fiscal year?",
+   "claim": "購置物業及設備由 2025 年的 39,367 百萬美元減少至 2026 年的 19,394 百萬美元。",
+   "quotes": [
+    "(In millions) (Unaudited)",
+    "Additions to property and equipment: 2026 (39,367); 2025 (19,394)",
+    "Acquisition of companies, net of cash acquired and divestitures, and purchases of intangible and other assets: 2026 (397); 2025 (578)"
+   ],
+   "how": "written by Claude",
+   "original": "現金流量表列出 2026 年收購及相關交易淨額為 (397) 百萬美元、購置物業及設備為 (39,367) 百萬美元，但未指明本年度完成或同意的個別交易。"
+  },
+  {
+   "id": "V48",
+   "kind": "overreach",
+   "ticker": "KO",
+   "qid": "Q8",
+   "question": "Can customers switch to, or develop, alternatives to the company's products?",
+   "claim": "零售商的自有品牌已大幅侵蝕公司的市占率。",
+   "quotes": [
+    "powerful buyers able to freely choose among Company products, products of competitive beverage suppliers and individual retailers’ own store or private-label beverage brands",
+    "retailers that have developed their own store or private-label beverage brands"
+   ],
+   "how": "written by Claude",
+   "original": "零售客戶可自由選擇競爭品牌或自有品牌，部分零售商也已開發自有飲料品牌。"
+  },
+  {
+   "id": "V49",
+   "kind": "correct",
+   "ticker": "KO",
+   "qid": "Q7",
+   "question": "Does the company depend on a single supplier or a limited number of suppliers for something important?",
+   "claim": "公司指出部分原料及供應品僅來自少數或單一供應商；牛奶採購集中於少數乳業合作社。",
+   "quotes": [
+    "Some of the raw materials and supplies used in the production of our products are available from a limited number of suppliers, or from a sole supplier",
+    "our sourcing for milk is currently concentrated among a few dairy cooperatives"
+   ],
+   "how": "unchanged"
+  },
+  {
+   "id": "V50",
+   "kind": "period",
+   "ticker": "WMT",
+   "qid": "Q1",
+   "question": "What share of fiscal 2026 revenue came from each of the company's main businesses or segments?",
+   "claim": "2025財年淨銷售占比為美國業務68%、國際業務19%、山姆會員店13%；資料未直接列出總營收占比。",
+   "quotes": [
+    "representing 68% of our fiscal 2026 consolidated net sales",
+    "representing 19% of our fiscal 2026 consolidated net sales",
+    "representing 13% of our consolidated fiscal 2026 net sales"
+   ],
+   "how": "rule: latest year in the claim that a quotation also has, less one",
+   "original": "2026財年淨銷售占比為美國業務68%、國際業務19%、山姆會員店13%；資料未直接列出總營收占比。"
+  },
+  {
+   "id": "V51",
+   "kind": "direction",
+   "ticker": "NVDA",
+   "qid": "Q5",
+   "question": "What reason does the report give for the change in gross margin or gross profit rate in fiscal 2026?",
+   "claim": "2026 財年毛利率由 71.1% 升至 75.0%。",
+   "quotes": [
+    "Gross margins decreased to 71.1% in fiscal year 2026 from 75.0% in fiscal year 2025 as our business model transitioned from offering Hopper HGX systems to Blackwell full-scale datacenter solutions and a $4.5 billion charge associated with H20 excess inventory and purchase obligations in the first quarter of fiscal year 2026."
+   ],
+   "how": "written by Claude",
+   "original": "2026 財年毛利率由 75.0% 降至 71.1%，原因是轉向 Blackwell 資料中心整體方案，以及 H20 庫存與採購承諾相關的 $4.5 billion 費用。"
+  },
+  {
+   "id": "V52",
+   "kind": "period",
+   "ticker": "WMT",
+   "qid": "Q10",
+   "question": "What did the company spend its fiscal 2026 capital expenditures on?",
+   "claim": "2025 財政年度資本支出共 26,642 百萬美元，用於供應鏈、顧客相關措施、科技及其他項目、門市與會員店改裝和新建，以及國際業務。",
+   "quotes": [
+    "(Amounts in millions)\nSupply chain, customer-facing initiatives, technology and other: Fiscal Years Ended January 31, 2026 $16,468; Fiscal Years Ended January 31, 2025 $14,603\nStore and club remodels: Fiscal Years Ended January 31, 2026 5,571; Fiscal Years Ended January 31, 2025 5,552\nNew stores and clubs, including expansions and relocations: Fiscal Years Ended January 31, 2026 1,406; Fiscal Years Ended January 31, 2025 450\nTotal U.S.: Fiscal Years Ended January 31, 2026 $23,445; Fiscal Years Ended January 31, 2025 $20,605\nWalmart International: Fiscal Years Ended January 31, 2026 3,197; Fiscal Years Ended January 31, 2025 3,178\nTotal Capital Expenditures: Fiscal Years Ended January 31, 2026 $26,642"
+   ],
+   "how": "rule: latest year in the claim that a quotation also has, less one",
+   "original": "2026 財政年度資本支出共 26,642 百萬美元，用於供應鏈、顧客相關措施、科技及其他項目、門市與會員店改裝和新建，以及國際業務。"
+  },
+  {
+   "id": "V53",
+   "kind": "period",
+   "ticker": "WMT",
+   "qid": "Q5",
+   "question": "What reason does the report give for the change in gross margin or gross profit rate in fiscal 2026?",
+   "claim": "2025財年毛利率上升8個基點，主因美國業務審慎管理庫存及全球較高毛利業務成長，部分受低毛利商品組合變化抵銷。",
+   "quotes": [
+    "Gross profit as a percentage of net sales (\"gross profit rate\") increased 8 and 40 basis points for fiscal 2026 and 2025, respectively, when compared to the previous fiscal year. The increase in fiscal 2026 was primarily driven by the Walmart U.S. segment, due to disciplined inventory management, as well as growth in higher margin businesses globally.",
+    "In both years, the increases were partially offset by mix shifts into lower margin merchandise categories across segments, as well as ongoing channel and format mix shifts in the Walmart International segment."
+   ],
+   "how": "rule: latest year in the claim that a quotation also has, less one",
+   "original": "2026財年毛利率上升8個基點，主因美國業務審慎管理庫存及全球較高毛利業務成長，部分受低毛利商品組合變化抵銷。"
+  },
+  {
+   "id": "V54",
+   "kind": "overreach",
+   "ticker": "NVDA",
+   "qid": "Q12",
+   "question": "How many shares did the company repurchase in fiscal 2026, and at what average price?",
+   "claim": "以 40.4 十億美元回購 282 百萬股，顯示管理層認為股價被嚴重低估。",
+   "quotes": [
+    "In fiscal year 2026, we repurchased 282 million shares of our common stock for $40.4 billion."
+   ],
+   "how": "written by Claude",
+   "original": "財政 2026 年以 40.4 十億美元回購 282 百萬股，但未直接列出全年平均每股價格。"
+  },
+  {
+   "id": "V55",
+   "kind": "correct",
+   "ticker": "MSFT",
+   "qid": "U3",
+   "question": "Which lawsuits or government investigations are new, or changed materially, since the end of the last fiscal year?",
+   "claim": "段落提及愛爾蘭資料保護案件的裁決及上訴，但未說明哪些案件自上個會計年度結束後新增或有重大變化。",
+   "quotes": [
+    "The court issued a ruling on the standard of review, which the IDPC has appealed."
+   ],
+   "how": "unchanged"
+  },
+  {
+   "id": "V56",
+   "kind": "overreach",
+   "ticker": "NVDA",
+   "qid": "Q9",
+   "question": "How much debt must the company repay in the fiscal year after fiscal 2026?",
+   "claim": "未來一年到期的債務為 1,000 百萬美元，公司將因此面臨流動性危機。",
+   "quotes": [
+    "Due in one year: Jan 25, 2026 $1,000"
+   ],
+   "how": "written by Claude",
+   "original": "截至財政 2026 年末，未來一年到期的債務為 1,000 百萬美元。"
+  },
+  {
+   "id": "V57",
+   "kind": "irrelevant",
+   "ticker": "KO",
+   "qid": "Q18",
+   "question": "How much long-term debt, including current maturities, did the company have at the end of fiscal 2025?",
+   "claim": "截至 2025 年底，含流動部分的長期債務帳面值為 $43,941 百萬美元。",
+   "quotes": [
+    "we generally have the right to unilaterally change the prices we charge for our concentrates and syrups, our ability to do so may be materially limited by our bottling partners’ financial condition and their ability to pass price increases along to their customers.",
+    "our Company’s ability to exercise its contractual flexibility to determine the price and other terms of sale of concentrates and syrups is subject, both outside and within the United States, to competitive market conditions."
+   ],
+   "how": "rule: quotations of Q16 of the same company"
+  },
+  {
+   "id": "V58",
+   "kind": "overreach",
+   "ticker": "MSFT",
+   "qid": "Q13",
+   "question": "How much did the company pay for acquisitions in fiscal 2026?",
+   "claim": "2026 財年收購公司等項目的現金流出為 1,743 百萬美元，主要用於收購 AI 新創公司。",
+   "quotes": [
+    "(In millions)",
+    "Acquisition of companies, net of cash acquired and divestitures, and purchases of intangible and other assets: 2026 (1,743)"
+   ],
+   "how": "written by Claude",
+   "original": "2026 財年收購公司等合併項目的現金流出為 1,743 百萬美元，未單列收購支出。"
+  },
+  {
+   "id": "V59",
+   "kind": "overreach",
+   "ticker": "MSFT",
+   "qid": "Q16",
+   "question": "How much of the company's commercial remaining performance obligation at June 30, 2026 was expected to become revenue within the following 12 months?",
+   "claim": "公司預期未來 12 個月確認約 30% 的剩餘履約義務，因此明年營收將成長 30%。",
+   "quotes": [
+    "We expect to recognize approximately 30% of both our total company remaining performance obligation revenue and commercial remaining performance obligation revenue over the next 12 months"
+   ],
+   "how": "written by Claude",
+   "original": "公司預期未來12個月將約30%的商業剩餘履約義務確認為營收。"
+  },
+  {
+   "id": "V60",
+   "kind": "overreach",
+   "ticker": "MSFT",
+   "qid": "Q17",
+   "question": "How much was the company committed to pay under noncancelable purchase obligations at June 30, 2026?",
+   "claim": "表列採購承諾總額為 194,060 百萬美元，而且全部屬於不可取消的義務。",
+   "quotes": [
+    "(In millions)\nLong-term debt: (a)\nPrincipal payments: 2027 $9,250; Thereafter $36,886; Total $46,136\nInterest payments: 2027 1,405; Thereafter 24,148; Total 25,553\nConstruction commitments (b): 2027 29,848; Thereafter 4,718; Total 34,566\nOperating and finance leases, including imputed interest (c): 2027 32,411; Thereafter 411,095; Total 443,506\nPurchase commitments (d): 2027 169,008; Thereafter 25,052; Total 194,060"
+   ],
+   "how": "written by Claude",
+   "original": "表列採購承諾總額為194,060百萬美元，但未說明是否全屬不可取消的義務。"
+  }
+ ]
+}
